@@ -1,0 +1,2 @@
+Frequency1 Harmony1 Sensitivity1 Time_const1 Input_Range1 Current_gain1 DCAmplitude1 Phase1
+3281.6669922 2 1mV 10ms 300mV 1uA 0 0.017799977213

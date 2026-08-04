@@ -1,0 +1,2 @@
+Frequency2 Harmonic2 Sensitivity2 Time_const2 Input_Range2 Current_gain2 DCAmplitude2 Phase2
+1027.2 1 2mV 10ms 300mV 1uA 2.5529997349 0.33519993536
